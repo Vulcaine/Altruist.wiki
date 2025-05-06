@@ -9,4 +9,4 @@ Altruist is a modular, high-performance game server framework for building real-
 - 💾 Integrated Redis + ScyllaDB caching and persistence
 - 🧱 Modular structure designed for maximum extendability
 
-If you're interested in contributing or collaborating, please read our [Open Source Collaboration Guidelines](../Open-Source-Collaboration-Guidline).
+If you're interested in contributing or collaborating, please read our [Open Source Collaboration Guidelines](https://github.com/Vulcaine/Altruist/wiki/Open-Source-Collaboration-Guidline).
