@@ -78,8 +78,8 @@ dotnet format
 > Just make sure the final contribution is understandable, maintainable, and reviewed by a human.
 
 ## 💬 Discussions & Support
-- For bugs or issues, open a [GitHub Issue](../../issues)
-- For general questions or architecture discussion, use [GitHub Discussions](../../discussions)
+- For bugs or issues, open a [GitHub Issue](https://github.com/Vulcaine/Altruist/issues)
+- For general questions or architecture discussion, use [GitHub Discussions](https://github.com/Vulcaine/Altruist/discussions)
 - We welcome feature suggestions — open an issue with `[proposal]` in the title
 
 ## 🔐 Code of Conduct
